@@ -25,6 +25,7 @@
         "drupal/faqfield": "^8.0",
         "drupal/pathauto": "^1.15",
         "drupal/simplenews": "^4.1",
+        "drupal/thex": "^11.0",
         "drush/drush": "^13.7"
     },
     "conflict": {
